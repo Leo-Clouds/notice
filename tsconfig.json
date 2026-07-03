@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    // ...
+    "types": [
+      "vue-router/auto"
+    ]
+  },
+  "include": [
+    "src/pages/**/*.ts",
+    "src/pages/**/*.d.ts",
+    "src/**/*.vue"
+  ]
+}
