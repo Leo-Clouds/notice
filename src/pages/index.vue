@@ -350,7 +350,7 @@ onUnmounted(() => {
 
         <div class="w-full max-h-32 overflow-y-auto mt-3 space-y-1">
           <div v-for="(item, index) in list" :key="index" class="text-xs sm:text-sm text-slate-300">
-            当 x={{ index }} 时，y={{ toPlainString(item.y) }}   <!-- ✅ 永远没有 "e" -->
+            当 x={{ index }} 时，y={{ toPlainString(item.y) }}
           </div>
         </div>
       </div>
